@@ -2,8 +2,8 @@
 
  * [Tutorial](Tutorial)
 
- * [Query Ideas](Query Ideas)
+ * [Query Ideas](QueryIdeas)
 
- * [Query API](Query API)
+ * [Query API](QueryAPI)
 
- * [How to deploy Perfume](How to deploy Perfume)
+ * [How to deploy Perfume](HowtodeployPerfume)
