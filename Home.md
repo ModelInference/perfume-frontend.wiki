@@ -1,9 +1,9 @@
 # Perfume
 
- * [Tutorial](Tutorial)
-
- * [Query Ideas](QueryIdeas)
+ * [How to deploy Perfume](HowtodeployPerfume)
 
  * [Query API](QueryAPI)
 
- * [How to deploy Perfume](HowtodeployPerfume)
+ * [Query Ideas](QueryIdeas)
+
+
