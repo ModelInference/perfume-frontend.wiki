@@ -1,7 +1,7 @@
 The following shell script clones the perfume-frontend repository, builds necessary pages, deploys to a specified directory, and removes development files from the deployment.
 
 Shell script contents:
-```
+```bash
 #!bash
 #!/bin/bash
 
