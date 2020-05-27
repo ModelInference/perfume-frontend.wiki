@@ -36,7 +36,7 @@ rm -rf Makefile.py README.md deploy_perfume.* template/
 ```
 
 Put the above "shell script contents" into a file called deploy_perfume_frontend.sh, then in a terminal, make it executable, and run it:
-```
+```bash
 #!bash
 chmod +x deploy_perfume_frontend.sh
 ./deploy_perfume_frontend.sh
